@@ -1,5 +1,3 @@
-## Environment Setup for Linux (the easy way)
-  
 ### Prerequisites:
 * Docker Engine: https://docs.docker.com/installation/ubuntulinux/
 * Docker Compose: https://docs.docker.com/compose/install/
