@@ -3,12 +3,15 @@
 * [Docker Container Architecture](https://github.com/SpotScore/spotscore/wiki/Docker-Container-Architecture)
 * [Environment Setup for Linux (the easy way)](https://github.com/SpotScore/spotscore/wiki/Environment-Setup-for-Linux-%28the-easy-way%29)
 * [Environment Setup for Windows and OS X (includes additional step of drinking coffee)](https://github.com/SpotScore/spotscore/wiki/Environment-Setup-for-Windows-and-OS-X-%28includes-additional-step-of-drinking-coffee%29)
+
 ### Managing Environment Images and Containers
 * [Working with Vagrant]()
 * [Working with Docker images and containers]()
+
 ### Getting OSM Data to PostgreSQL
 * [Downloading OSM (Test) Data](https://github.com/SpotScore/spotscore/wiki/Downloading-OSM-Test-Data)
 * [Loading OSM data into PostgreSQL database using osm2pgsql](Loading-OSM-data-into-PostgreSQL-database-using-osm2pgsql)
 * [Connecting to the Database]()
+
 ### Making manual SQL Queries and Displaying with QGIS
 
