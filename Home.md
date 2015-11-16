@@ -6,7 +6,7 @@
 
 ### Managing Environment Images and Containers
 * [Working with Vagrant](https://github.com/SpotScore/spotscore/wiki/Working-with-Vagrant)
-* [Working with Docker images and containers]()
+* [Working with Docker Images and Containers](https://github.com/SpotScore/spotscore/wiki/Working-with-Docker-Images-and-Containers)
 
 ### Getting OSM Data to PostgreSQL
 * [Downloading OSM (Test) Data](https://github.com/SpotScore/spotscore/wiki/Downloading-OSM-Test-Data)
