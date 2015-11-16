@@ -1,4 +1,4 @@
-## How to load PostGIS data to QGIS layers
+### How to load PostGIS data to QGIS layers
 
 1. Download and install [QGIS](https://www.qgis.org/en/site/forusers/download.html)
 2. Run your PostgreSQL/PostGIS database (container) where you loaded data with osm2pgsql.
@@ -25,7 +25,7 @@
 
 For further documentation please read the official [QGIS User Guide](http://docs.qgis.org/2.8/en/docs/user_manual/).
 
-## Additional tools
+### Additional tools
 
 * A useful plug-in for visualizing SQL query results is the "DB Manager". You can install it through the menu `"Plugins" > "Manage and Install Plugins..."`.
 
