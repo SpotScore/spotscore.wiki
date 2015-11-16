@@ -14,5 +14,6 @@
 * [Connecting to the Database]()
 
 ### Making manual SQL Queries and Displaying with QGIS
+* [Visualising The Data with QGIS Desktop](https://github.com/SpotScore/spotscore/wiki/Visualising-The-Data-with-QGIS-Desktop)
 * [Example Queries](https://github.com/SpotScore/spotscore/wiki/Example-Queries)
 
