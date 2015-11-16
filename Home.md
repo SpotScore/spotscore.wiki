@@ -5,7 +5,7 @@
 * [Environment Setup for Windows and OS X (includes additional step of drinking coffee)](https://github.com/SpotScore/spotscore/wiki/Environment-Setup-for-Windows-and-OS-X-%28includes-additional-step-of-drinking-coffee%29)
 
 ### Managing Environment Images and Containers
-* [Working with Vagrant]()
+* [Working with Vagrant](https://github.com/SpotScore/spotscore/wiki/Working-with-Vagrant)
 * [Working with Docker images and containers]()
 
 ### Getting OSM Data to PostgreSQL
